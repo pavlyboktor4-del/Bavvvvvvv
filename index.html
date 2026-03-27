@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexFlow Portal | Living Entity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Core Vitality Canvas -->
+  <canvas id="vitality-canvas"></canvas>
+
+  <!-- Magnetic Cursor Aura -->
+  <div class="cursor-aura"></div>
+
+  <!-- Header & Accessibility Toggle -->
+  <header class="header">
+    <div class="logo">NexFlow</div>
+    <button id="heartbeat-toggle" class="heartbeat-toggle" title="Toggle Static Mode">💗</button>
+  </header>
+
+  <!-- Main Container -->
+  <main id="app-container">
+    <!-- Landing & Auth Page -->
+    <section id="auth-page" class="view">
+      <div class="hero-section">
+        <h1>Welcome to <span class="accent-text">NexFlow</span></h1>
+        <p>The Living Entity for Fluid Project Management.</p>
+      </div>
+
+      <div class="auth-container interactive-card" id="auth-container">
+        <form id="auth-form">
+          <h2 id="auth-title">Login to Portal</h2>
+          <div class="input-group">
+            <input type="email" id="email" placeholder="Email" required>
+          </div>
+          <div class="input-group">
+            <input type="password" id="password" placeholder="Password" required>
+          </div>
+          <button type="submit" id="auth-btn" class="primary-btn">Sync with Entity</button>
+          <p class="toggle-auth">New here? <span id="auth-mode-toggle">Register Access</span></p>
+        </form>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card interactive-card" data-accent="#ff00ff">
+          <h3>Real-time Pulse</h3>
+          <p>Experience live updates synced with the system's heartbeat.</p>
+        </div>
+        <div class="feature-card interactive-card" data-accent="#00ff00">
+          <h3>Organic Flow</h3>
+          <p>Fluid animations and morphing shapes for natural navigation.</p>
+        </div>
+        <div class="feature-card interactive-card" data-accent="#0000ff">
+          <h3>Smart RBAC</h3>
+          <p>Tailored access for Managers, Leaders, and Members.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reveal Sequence Layer -->
+    <div id="reveal-layer" class="hidden">
+      <div class="reveal-content">
+        <div class="avatar-ring-container">
+          <div class="glow-pulse"></div>
+          <img id="user-reveal-avatar" src="" alt="User Avatar" class="reveal-avatar">
+        </div>
+        <h2 id="welcome-text"></h2>
+      </div>
+    </div>
+
+    <!-- Dashboard Page -->
+    <section id="dashboard-page" class="view hidden">
+      <aside class="sidebar interactive-card">
+        <div class="user-profile">
+          <div class="avatar-container">
+            <img id="user-avatar" src="" alt="Profile">
+          </div>
+          <span id="user-name"></span>
+          <span id="user-role"></span>
+        </div>
+        <nav class="sidebar-nav">
+          <!-- Links based on Role -->
+        </nav>
+        <button id="logout-btn" class="secondary-btn">Disconnect</button>
+      </aside>
+
+      <div class="dashboard-content">
+        <header class="dashboard-header">
+          <h2 id="view-title">Entity Status</h2>
+          <div id="project-status" class="status-badge">Nominal</div>
+        </header>
+
+        <div id="tasks-grid" class="tasks-grid">
+          <!-- Organic Cards will be injected here -->
+        </div>
+
+        <!-- Meeting Module -->
+        <div id="meeting-module" class="meeting-module hidden interactive-card">
+            <div class="meeting-header">
+                <h3>Live Sync: <span id="meet-type">Team Meet</span></h3>
+                <button id="close-meet">×</button>
+            </div>
+            <div class="visualizer-container">
+                <div class="audio-bar" style="--i:1"></div>
+                <div class="audio-bar" style="--i:2"></div>
+                <div class="audio-bar" style="--i:3"></div>
+                <div class="audio-bar" style="--i:4"></div>
+                <div class="audio-bar" style="--i:5"></div>
+                <div class="audio-bar" style="--i:6"></div>
+                <div class="audio-bar" style="--i:7"></div>
+                <div class="audio-bar" style="--i:8"></div>
+            </div>
+            <div class="meeting-controls">
+                <button class="control-btn" id="mic-toggle">🎙️</button>
+                <button class="control-btn" id="cam-toggle">📹</button>
+            </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Firebase & App Scripts -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
